@@ -1,0 +1,38 @@
+{
+    "name": "शहीद भगत सिंह शाखा",
+    "short_name": "भगत सिंह शाखा",
+    "description": "ऑफलाइन शाखा प्रबंधन ऐप - Made By Arpit",
+
+    "start_url": "index.html",
+
+    "display": "standalone",
+
+    "background_color": "#ff7a00",
+
+    "theme_color": "#ff7a00",
+
+
+    "lang": "hi",
+
+
+    "orientation": "portrait",
+
+
+    "icons": [
+
+        {
+            "src": "assets/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+
+
+        {
+            "src": "assets/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+
+    ]
+
+}

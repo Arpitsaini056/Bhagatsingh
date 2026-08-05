@@ -1,0 +1,940 @@
+/* =================================
+   शहीद भगत सिंह शाखा
+   Main Style CSS
+   Made By Arpit
+================================= */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Noto Sans Devanagari', sans-serif;
+}
+
+
+body{
+
+    background:#fff7ed;
+    color:#333;
+    min-height:100vh;
+
+}
+
+
+/* ===============================
+   Loader
+================================ */
+
+
+#loader{
+
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#ff7a00;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+
+}
+
+
+.loader-box{
+
+    text-align:center;
+    color:white;
+
+}
+
+
+.loader-circle{
+
+    width:50px;
+    height:50px;
+    border:5px solid white;
+    border-top-color:transparent;
+    border-radius:50%;
+    margin:auto;
+    animation:rotate 1s linear infinite;
+
+}
+
+
+@keyframes rotate{
+
+    100%{
+        transform:rotate(360deg);
+    }
+
+}
+
+
+
+/* ===============================
+ Sidebar
+================================ */
+
+
+.sidebar{
+
+    position:fixed;
+    left:0;
+    top:0;
+    width:260px;
+    height:100vh;
+    background:linear-gradient(
+        180deg,
+        #ff7a00,
+        #e65100
+    );
+
+    color:white;
+    padding:20px;
+    z-index:100;
+
+}
+
+
+
+.logo{
+
+    text-align:center;
+    margin-bottom:30px;
+
+}
+
+
+.logo h1{
+
+    font-size:50px;
+
+}
+
+
+.logo h2{
+
+    font-size:22px;
+
+}
+
+
+.logo p{
+
+    margin-top:8px;
+    font-size:14px;
+
+}
+
+
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+
+.sidebar li{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    margin:8px 0;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+
+.sidebar li:hover,
+.sidebar li.active{
+
+    background:rgba(255,255,255,.25);
+
+}
+
+
+
+.sidebar li span{
+
+    font-size:25px;
+
+}
+
+
+
+.sidebar li p{
+
+    font-size:17px;
+
+}
+
+
+
+
+
+/* ===============================
+ Main
+================================ */
+
+
+main{
+
+    margin-left:260px;
+    padding:20px;
+
+}
+
+
+
+header{
+
+    background:white;
+    border-radius:15px;
+    padding:15px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+#menuBtn{
+
+    display:none;
+    border:none;
+    background:#ff7a00;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+    font-size:20px;
+
+}
+
+
+
+
+.clock h3{
+
+    color:#e65100;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+ Dashboard Cards
+================================ */
+
+
+.card-grid{
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+    margin-top:25px;
+
+}
+
+
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    border-top:5px solid #ff7a00;
+    transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.card h3{
+
+    font-size:17px;
+    color:#555;
+
+}
+
+
+
+.card h1{
+
+    margin-top:15px;
+    color:#e65100;
+    font-size:35px;
+
+}
+
+
+
+
+
+/* ===============================
+ Welcome
+================================ */
+
+
+.welcome{
+
+    background:white;
+    margin-top:25px;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.welcome h2{
+
+    color:#e65100;
+
+}
+
+
+
+.welcome h3{
+
+    margin-top:15px;
+    color:#ff7a00;
+
+}
+
+
+
+
+
+/* ===============================
+ Pages
+================================ */
+
+
+.page{
+
+    display:none;
+    margin-top:25px;
+
+}
+
+
+.active-page{
+
+    display:block;
+
+}
+
+
+
+
+/* ===============================
+ Footer
+================================ */
+
+
+footer{
+
+    text-align:center;
+    margin-top:40px;
+    padding:20px;
+    color:#e65100;
+
+}
+
+
+
+
+
+
+/* ===============================
+ Bottom Navigation
+================================ */
+
+
+.bottom-nav{
+
+    display:none;
+
+}
+/* =====================================
+   Responsive CSS
+   शहीद भगत सिंह शाखा
+   Made By Arpit
+===================================== */
+
+
+/* ===============================
+   Tablet
+================================ */
+
+@media(max-width:1100px){
+
+
+    .card-grid{
+    
+        grid-template-columns:repeat(3,1fr);
+    
+    }
+    
+    
+    
+    }
+    
+    
+    
+    
+    /* ===============================
+       Mobile
+    ================================ */
+    
+    
+    @media(max-width:768px){
+    
+    
+    
+    body{
+    
+        padding-bottom:80px;
+    
+    }
+    
+    
+    
+    /* Sidebar */
+    
+    .sidebar{
+    
+        left:-280px;
+        transition:.3s;
+    
+    }
+    
+    
+    
+    .sidebar.active{
+    
+        left:0;
+    
+    }
+    
+    
+    
+    /* Main */
+    
+    main{
+    
+        margin-left:0;
+        padding:15px;
+    
+    }
+    
+    
+    
+    
+    header{
+    
+        gap:10px;
+    
+    }
+    
+    
+    
+    #menuBtn{
+    
+        display:block;
+    
+    }
+    
+    
+    
+    
+    header h2{
+    
+        font-size:18px;
+    
+    }
+    
+    
+    
+    header p{
+    
+        font-size:12px;
+    
+    }
+    
+    
+    
+    .clock h3{
+    
+        font-size:18px;
+    
+    }
+    
+    
+    
+    
+    
+    /* Cards */
+    
+    
+    .card-grid{
+    
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+    
+    }
+    
+    
+    
+    .card{
+    
+        padding:15px;
+    
+    }
+    
+    
+    
+    .card h3{
+    
+        font-size:14px;
+    
+    }
+    
+    
+    
+    .card h1{
+    
+        font-size:28px;
+    
+    }
+    
+    
+    
+    
+    /* Welcome */
+    
+    
+    .welcome{
+    
+        padding:20px;
+    
+    }
+    
+    
+    
+    .welcome h2{
+    
+        font-size:20px;
+    
+    }
+    
+    
+    
+    
+    
+    /* Bottom Navigation */
+    
+    
+    .bottom-nav{
+    
+        display:flex;
+        position:fixed;
+        bottom:0;
+        left:0;
+        width:100%;
+        height:70px;
+        background:white;
+        box-shadow:0 -5px 15px rgba(0,0,0,.15);
+        justify-content:space-around;
+        align-items:center;
+        z-index:200;
+    
+    }
+    
+    
+    
+    .nav-btn{
+    
+        border:none;
+        background:none;
+        font-size:22px;
+        color:#555;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        cursor:pointer;
+    
+    }
+    
+    
+    
+    .nav-btn span{
+    
+        font-size:11px;
+        margin-top:3px;
+    
+    }
+    
+    
+    
+    .nav-btn.active{
+    
+        color:#ff7a00;
+    
+    }
+    
+    
+    
+    
+    
+    }
+    
+    
+    
+    /* ===============================
+     Small Mobile
+    ================================ */
+    
+    
+    @media(max-width:400px){
+    
+    
+    .card-grid{
+    
+        grid-template-columns:1fr;
+    
+    }
+    
+    
+    
+    .logo h2{
+    
+        font-size:18px;
+    
+    }
+    
+    
+    
+    header h2{
+    
+        font-size:16px;
+    
+    }
+    
+    
+    }
+    /* ==========================
+   Form Design
+========================== */
+
+
+.form-box{
+
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    margin-top:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.input-group{
+
+    margin-bottom:15px;
+
+}
+
+
+
+.input-group label{
+
+    display:block;
+    margin-bottom:5px;
+    color:#e65100;
+    font-weight:bold;
+
+}
+
+
+
+.input-group input,
+.input-group textarea{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+
+}
+
+
+
+.input-group textarea{
+
+    height:100px;
+    resize:none;
+
+}
+
+
+
+.save-btn{
+
+    width:100%;
+    padding:14px;
+    background:#ff7a00;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+
+
+.save-btn:hover{
+
+    background:#e65100;
+
+}
+
+
+
+
+.member-card{
+
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:15px;
+    border-left:5px solid #ff7a00;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+
+}
+
+
+.member-card button{
+
+    background:#e65100;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+
+}
+/* ==========================
+ Attendance Design
+========================== */
+
+
+.attendance-box{
+
+    background:white;
+    padding:20px;
+    border-radius:18px;
+    margin-top:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.attendance-card{
+
+    background:#fff7ed;
+    padding:15px;
+    margin:15px 0;
+    border-radius:12px;
+    border-left:5px solid #ff7a00;
+
+}
+
+
+
+.attendance-card h3{
+
+    color:#e65100;
+
+}
+
+
+
+.attendance-card button{
+
+    border:none;
+    padding:10px;
+    margin:5px;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    background:#ff7a00;
+
+}
+
+
+.attendance-card button:hover{
+
+    background:#e65100;
+
+}
+/* ==========================
+   Toli Design
+========================== */
+
+
+.toli-card{
+
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:15px;
+    border-left:5px solid #ff7a00;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.toli-card h3{
+
+    color:#e65100;
+
+}
+
+
+
+.toli-card button{
+
+    background:#e65100;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+/* ==========================
+ Reminder Design
+========================== */
+
+
+.reminder-card{
+
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:15px;
+    border-left:5px solid #ff7a00;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.reminder-card h3{
+
+    color:#e65100;
+
+}
+
+
+
+.reminder-card button{
+
+    background:#ff7a00;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    margin:5px;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+
+.reminder-card button:hover{
+
+    background:#e65100;
+
+}
+/* ==========================
+ Backup Design
+========================== */
+
+
+.backup-box{
+
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    margin-top:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+.upload-btn{
+
+    display:inline-block;
+    background:#ff7a00;
+    color:white;
+    padding:14px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+
+.delete-btn{
+
+    width:100%;
+    padding:14px;
+    background:#c62828;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+.delete-btn:hover{
+
+    background:#8e0000;
+
+}
